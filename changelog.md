@@ -1,3 +1,8 @@
+# v0.2.9
+
+* update to 2.2091
+* update to geode v6
+
 # v0.2.8
 
 * fix flipped wave trail
